@@ -1,0 +1,60 @@
+body
+{
+    background: #ffeef7;
+    font-family: "poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 40px;
+
+}
+.todo-container
+{
+    width: 90%;
+    max-width: 400px;
+}
+.title
+{
+    text-align: center;
+    color: #ff7aa6;
+    font-size: 28px;
+    margin-bottom: 20px;
+
+}
+.card
+{
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(255,140,160,0.25);
+
+}
+.task
+{
+    display: flex;
+    align-items: center;
+    background: #ffe3ee;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    transition: 0.3s ease;
+}
+.task:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255,140,160,0.2);
+
+}
+.task input[ type="checkbox"]{
+    width: 18px;
+    height: 18px;
+    accent-color: #ff7aa6;
+    margin-right: 12px;
+    cursor: pointer;
+}
+.task label{
+    font-size: 16px;
+    color: #444;
+}
